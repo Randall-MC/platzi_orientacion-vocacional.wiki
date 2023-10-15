@@ -87,3 +87,6 @@ El trabajo te da un espacio, un contexto en donde tú puedes expresar tu vocaci�
 ## Sé honesto contigo
 
 Honra y toma conciencia de tus circunstancias PERSONALES y ÚNICAS, etapa de vida, recursos, etc.
+
+![Piramide de Maslow](https://github.com/Randall-MC/platzi_orientacion-vocacional/assets/36461757/eafdf4f5-839f-4c60-9bd1-8ded508504bf)
+
