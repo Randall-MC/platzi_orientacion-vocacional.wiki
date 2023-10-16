@@ -155,6 +155,6 @@ Responder a estas preguntas, con honestidad, nos van a permitir trazar un camino
 
 ### El círculo de oro
 
-
+![image](https://github.com/Randall-MC/platzi_orientacion-vocacional/assets/36461757/17a84158-6861-4633-807b-2de7f5e9e2e0)
 
 ---
