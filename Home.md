@@ -13,6 +13,8 @@ Estoy en este curso porque no sé que es aquello que me apasiona, no sé cuál e
 
 A veces sobre pienso una idea porque me da miedo invertir recursos (tiempo o dinero) en algo que no sea mi pasión o propósito de vida.
 
+---
+
 ## ¿Qué es un propósito de vida?
 
 **Vocación**: acción de llamar, evocar. Inclinación o interés que una persona siente en su interior para dedicarse a una determinada forma de vida o un determinado trabajo. Actuación de acuerdo a nuestras características personales, de manera que la persona se siente satisfecha y segura de sí.  
@@ -90,3 +92,69 @@ Honra y toma conciencia de tus circunstancias PERSONALES y ÚNICAS, etapa de vid
 
 ![Piramide de Maslow](https://github.com/Randall-MC/platzi_orientacion-vocacional/assets/36461757/eafdf4f5-839f-4c60-9bd1-8ded508504bf)
 
+### El bienestar deriva de 2 perspectivas
+
+#### Felicidad hedónica
+
+Define el bienestar en términos de logro del placer y evitar el dolor. (Placer y disfrute)
+
+#### Felicidad eudaimónica
+
+Se centra en la autorrealización y define el bienestar en términos del grado en que una persona está funcionando plenamente. (Significado y propósito)  
+***Mayor actividad de la corteza prefrontal***
+
+### Punto de ajuste de la felicidad
+
+- El 50% del punto de ajuste de la felicidad de un individuo está determinado por la genética.
+- Otro 10% es el resultado de circunstancias que están fuera de nuestro control, cómo dónde naces y quiénes son tus padres.
+- Finalmente, el 40% del punto de ajuste de la **felicidad está bajo tu control**.
+
+### Recompensa a mediano y largo plazo
+
+Aprender el equilibrio fino entre realizar actividades de disfrute inmediato (hedónicas) y poder cultivar hábitos y actividades cuyas recompensas las disfrutará mi "yo del futuro".  
+**Se requiere tanto hedonía como eudaimonía para florecer**.
+
+## Reto #1 - ¿Cuáles crees que son las razones que hoy te están impidiendo avanzar?
+
+- No haber terminado la universidad
+- No tener un trabajo
+- No tener un propósito
+- No saber que hacer con mi vida
+
+Mira con compasión a esos miedos, o creencias limitantes, o lo que fuera que consideres que sean las trabas y hazte la pregunta ¿Qué pasaría si lo hago aun con... (la presencia de estas "trabas")?
+
+**Una visión sin un plan y sin pasarlo a la acción, es solo un sueño**.  
+*Una visión, si la avanzamos, así sea en pequeños pasos, es un norte de vida*.
+
+---
+
+## Tu propósito = Tu mejor despertador
+
+**Propósito**: tu legado, tu misión de vida.  
+La búsqueda de tu pasión comienza con ese cambio que quieres ver en el mundo.  
+**¿Qué es la pasión?** En el campo profesional, describe el trabajo que amamos hacer y con el que nos sentimos en completa armonía mental, emocional y espiritual. Pasión es aquel trabajo que nos hace sentir que nuestra misión de vida está alineada a nuestra misión de negocio.
+
+### Encontrando lo que te apasiona
+
+- ¿Cuál es el legado que quieres dejar en este mundo?
+- ¿Cómo quieres ser recordado por tus hijos y nietos?
+- ¿Qué quieres que las personas digan sobre ti en tu funeral?
+- ¿Qué problema del mundo te mueve profundamente y sientes que podrías hacer un cambio?
+- ¿Qué diferencia quieres hacer en el mundo?
+- ¿Qué experiencia de vida te marcó tanto que ahora no quieres que nadie más pase por lo mismo?
+- ¿Qué te enoja y quieres asegurarte de que no vuelva a suceder de nuevo?
+- ¿Qué valores quieres reforzar en el mundo?
+
+Responder a estas preguntas, con honestidad, nos van a permitir trazar un camino con sentido. Es importante que a medida que vamos avanzando en la vida exista una conexión con aquello que nos mueve, nos llena, nos apasiona. Por que el camino de la vida suele ser difícil, pero es más fácil superar los obstáculos cuando estás alineado con aquello que te apasiona.
+
+---
+
+## How great leaders inspire action
+
+> **Simon Sinek**
+
+### El círculo de oro
+
+
+
+---
