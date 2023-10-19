@@ -147,14 +147,60 @@ La búsqueda de tu pasión comienza con ese cambio que quieres ver en el mundo.
 
 Responder a estas preguntas, con honestidad, nos van a permitir trazar un camino con sentido. Es importante que a medida que vamos avanzando en la vida exista una conexión con aquello que nos mueve, nos llena, nos apasiona. Por que el camino de la vida suele ser difícil, pero es más fácil superar los obstáculos cuando estás alineado con aquello que te apasiona.
 
+[Enlace a un Ebook gratuito](https://expansionpersonal.com/platzi-proposito/)
+
 ---
 
 ## How great leaders inspire action
-
-> **Simon Sinek**
 
 ### El círculo de oro
 
 ![image](https://github.com/Randall-MC/platzi_orientacion-vocacional/assets/36461757/17a84158-6861-4633-807b-2de7f5e9e2e0)
 
+> **Simon Sinek**
+
+"Al parecer todos los grandes líderes que inspiran, y las organizaciones en el mundo, todos piensan, actúan y se comunican exactamente de la misma manera. De manera opuesta a todos los demás."
+
+**Por qué, Cómo y Qué**. Esta pequeña idea explica por qué algunas organizaciones y algunos líderes pueden inspirar mientras que otros no.
+
+- Qué - Cada persona, cada organización del planeta sabe lo que hace en un 100%.
+- Cómo - Algunas saben cómo lo hacen: llámese propuesta de valor agregado, proceso patrimonial o PUV (Propuesta Única de Venta).
+- Por qué - Pero muy poca gente u organizaciones saben por qué hacen lo que hacen. Y cuando digo "por qué" no me refiero a "ganar dinero". Eso es un resultado. Siempre lo es. Con "por qué" quiero decir ¿cuál es el propósito? ¿Cuál es la causa? ¿Cuál es la creencia? ¿Por qué existe la compañía? ¿Cuál es la razón para levantarse cada mañana? ¿Y por qué debería importarle a alguien?
+
+Como resultado, nuestra manera de pensar y actuar, nuestra manera de comunicarnos es de afuera hacia adentro. Es obvio, Vamos de lo más definido a lo más difuso.  
+Pero los líderes inspirados y las organizaciones inspiradas, sin importar su tamaño, sin importar su rubro, todos piensan, actúan y se comunican desde adentro hacia afuera.
+
+#### Ejemplo
+
+Si Apple fuera como los demás, su mensaje de mercadeo diría algo así:
+
+- Qué: Fabricamos computadoras genial
+- Cómo: Están muy bien diseñadas, son sencillas y fáciles de usar.
+
+Asi es como Apple en realidad se comunica:
+
+- Por qué: En todo lo que hacemos, creemos en el cambio del status quo. Creemos en un pensamiento diferente.
+- Cómo: La manera como desafiamos el status quo es haciendo productos muy bien diseñados, sencillos y fáciles de usar.
+- Qué: Sencillamente hacemos computadoras geniales.
+
+Esto demuestra que la gente no compra lo que uno hace; la gente compra el porqué uno lo hace.
+
+El objetivo no es hacer negocio con todos los que necesitan lo que uno tiene. El objetivo es hacer negocio con la gente que cree en lo que uno cree.
+
+[enlace a la referencia](https://www.ted.com/talks/simon_sinek_how_great_leaders_inspire_action?subtitle=es)
+
 ---
+
+## FODA personal
+
+|  |  |
+| --- | --- |
+| Mis fortalezas | Mis oportunidades |
+| Mis debilidades | Mis amenazas |
+
+---
+
+- ¿Cómo me siento respecto a mi actividad profesional hoy?
+- ¿Qué quiero hacer más?
+- ¿Qué quiero hacer menos?
+- ¿Qué es lo que quiero hacer que más miedo me da?
