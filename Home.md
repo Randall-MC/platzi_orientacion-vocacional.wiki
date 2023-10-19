@@ -198,9 +198,12 @@ El objetivo no es hacer negocio con todos los que necesitan lo que uno tiene. El
 | Mis fortalezas | Mis oportunidades |
 | Mis debilidades | Mis amenazas |
 
----
-
 - ¿Cómo me siento respecto a mi actividad profesional hoy?
 - ¿Qué quiero hacer más?
 - ¿Qué quiero hacer menos?
 - ¿Qué es lo que quiero hacer que más miedo me da?
+
+## IKIGAI
+
+![ikigai](https://github.com/Randall-MC/platzi_orientacion-vocacional/assets/36461757/664f8cdd-dad8-441d-9ac9-72c7c8186c0f)
+
